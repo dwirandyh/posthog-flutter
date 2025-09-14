@@ -27,7 +27,6 @@ migrate_working_dir/
 /pubspec.lock
 **/doc/api/
 .dart_tool/
-.packages
 build/
 ### Customs ###
 ios/Flutter/flutter_export_environment.sh
@@ -41,7 +40,6 @@ ios/Flutter/flutter_export_environment.sh
 
 # Files and directories created by pub
 .dart_tool/
-.packages
 build/
 # If you're building an application, you may want to check-in your pubspec.lock
 pubspec.lock
@@ -461,7 +459,7 @@ PublishScripts/
 # NuGet Symbol Packages
 *.snupkg
 # The packages folder can be ignored because of Package Restore
-**/[Pp]ackages/*
+# **/[Pp]ackages/*
 # except build/, which is used as an MSBuild target.
 !**/[Pp]ackages/build/
 # Uncomment if necessary however generally it will be regenerated when needed
